@@ -41,7 +41,7 @@ export function About() {
       onClick={(e) => { if (e.target === ref.current) close(); }}>
       {open && (
         <div className="about-in">
-          <header><h2 id="about-title">About Space Sandbox</h2>
+          <header><h2 id="about-title">About Voidfarer</h2>
             <button className="icon" aria-label="Close" onClick={close}><Close /></button></header>
           <section>
             <h3>What is real, and what isn’t</h3>

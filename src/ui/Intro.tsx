@@ -62,7 +62,7 @@ export function Intro() {
     <div className="intro" ref={root}>
       <div className="intro-black" />
       <div className="intro-words">
-        <h1>Space Sandbox</h1>
+        <h1>Voidfarer</h1>
         <p>The solar system at its real size</p>
         <button className="link">Skip</button>
       </div>

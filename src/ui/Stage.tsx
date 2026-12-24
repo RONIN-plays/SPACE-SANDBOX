@@ -15,7 +15,7 @@ function hasWebGL2(): boolean {
 const COPY = {
   webgl: {
     title: 'This browser can’t draw 3D here',
-    text: 'Space Sandbox needs WebGL 2. Open it in an up-to-date Chrome, Edge or Firefox. If you already have, go to the browser’s settings, turn on graphics (hardware) acceleration, and restart the browser.',
+    text: 'Voidfarer needs WebGL 2. Open it in an up-to-date Chrome, Edge or Firefox. If you already have, go to the browser’s settings, turn on graphics (hardware) acceleration, and restart the browser.',
   },
   crash: {
     title: 'The 3D view didn’t start',

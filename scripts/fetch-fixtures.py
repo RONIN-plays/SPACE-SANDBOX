@@ -30,7 +30,7 @@ def subsolar(body, center, utc):
         q = {'format': 'text', 'COMMAND': f"'{body}'", 'CENTER': f"'{center}'", 'EPHEM_TYPE': 'OBSERVER',
              'TLIST': ' '.join(f"'{t}'" for t in utc), 'TLIST_TYPE': 'JD', 'QUANTITIES': "'15'",
              'CSV_FORMAT': 'YES', 'OBJ_DATA': 'NO', 'ANG_FORMAT': 'DEG'}
-        req = urllib.request.Request(API + '?' + urllib.parse.urlencode(q), headers={'User-Agent': 'space-sandbox-ephemeris-fit'})
+        req = urllib.request.Request(API + '?' + urllib.parse.urlencode(q), headers={'User-Agent': 'voidfarer-ephemeris-fit'})
         open(path, 'w', encoding='utf-8').write(urllib.request.urlopen(req, timeout=120).read().decode())
         time.sleep(0.5)
     text = open(path, encoding='utf-8').read()

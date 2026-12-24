@@ -17,7 +17,7 @@ def vectors(cache, name, command, center, times=None, start=None, stop=None, ste
         else:
             q.update({'START_TIME': f"'{start}'", 'STOP_TIME': f"'{stop}'", 'STEP_SIZE': f"'{steps}'"})
         url = API + '?' + urllib.parse.urlencode(q)
-        req = urllib.request.Request(url, headers={'User-Agent': 'space-sandbox-ephemeris-fit'})
+        req = urllib.request.Request(url, headers={'User-Agent': 'voidfarer-ephemeris-fit'})
         text = urllib.request.urlopen(req, timeout=180).read().decode('utf-8', 'replace')
         if '$$SOE' not in text:
             raise RuntimeError(f'{name}: ' + text[-1500:])

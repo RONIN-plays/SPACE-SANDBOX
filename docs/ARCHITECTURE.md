@@ -1,4 +1,4 @@
-# Space Sandbox: architecture
+# Voidfarer: architecture
 
 Browser app: Vite 6 (Node here is 22.11, so do NOT move to Vite 7+), React, TypeScript, plain three.js
 (no R3F), zustand, gsap. Target machine: Intel Iris Xe laptop, 60 fps goal at 1080p on `medium`.

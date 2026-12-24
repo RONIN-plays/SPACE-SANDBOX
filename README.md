@@ -1,10 +1,10 @@
-# Space Sandbox
+# Voidfarer
 
 A true-scale solar system you can fly through in your browser. Every size, distance, spin and orbit comes from published data, and the planets are where they really are right now.
 
 ![Saturn, seen from the sunlit side of its rings](docs/screenshots/saturn.jpg)
 
-This is the first step of a personal project to rebuild the observable universe, one region at a time.
+Voidfarer is a personal space sandbox, and this is version 1: the first step towards rebuilding the observable universe, one region at a time.
 
 ## What you can do
 
