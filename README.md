@@ -2,6 +2,8 @@
 
 A true-scale solar system you can fly through in your browser. Every size, distance, spin and orbit comes from published data, and the planets are where they really are right now.
 
+**[Open Voidfarer in your browser](https://voidfarer-gamma.vercel.app/)**
+
 ![Saturn, seen from the sunlit side of its rings](docs/screenshots/saturn.jpg)
 
 Voidfarer is a personal space sandbox, and this is version 1: the first step towards rebuilding the observable universe, one region at a time.
@@ -18,7 +20,7 @@ Voidfarer is a personal space sandbox, and this is version 1: the first step tow
 |---|---|
 | ![Earth with city lights on its night side](docs/screenshots/earth.jpg) | ![Orbits of the outer planets around the Sun](docs/screenshots/overview.jpg) |
 
-## Run it
+## Run it yourself
 
 You need [Node.js](https://nodejs.org) 22 or later and a browser with WebGL 2.
 
